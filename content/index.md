@@ -3,7 +3,7 @@ name: 三好 隼人
 title: 三好 隼人 - snaq.me CTO / Head of Operations
 description: snaq.me CTO / Head of Operations。10 年で売上 5 倍・出荷生産性 8 倍・誤ピック率 1/10・組織 1→20 名。製造業の DX 相談・生成 AI 活用の組織導入・登壇を受け付けています。
 role_tag: CTO / Head of Operations
-contact_email: triple.jumper1829@gmail.com
+contact_email: hayato@miyoshi.dev
 stats:
   - num: "8×"
     label: "出荷生産性"
